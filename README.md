@@ -2,7 +2,7 @@
 
 ![GitHub Release](https://img.shields.io/github/v/release/kreier/daniel2)
 ![GitHub License](https://img.shields.io/github/license/kreier/daniel2)
-[![pages-build-deployment](https://github.com/kreier/daniel2/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/kreier/daniel2/actions/workflows/pages/pages-build-deployment)
+[![Deploy GitHub Pages](https://github.com/kreier/daniel2/actions/workflows/pages.yml/badge.svg)](https://github.com/kreier/daniel2/actions/workflows/pages.yml)
 
 Create a 3D character in Blender to represent the image from Daniel 2. The description is found in the verses 31 to 33:
 
